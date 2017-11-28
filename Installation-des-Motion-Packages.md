@@ -5,4 +5,7 @@ Um das Motion Package zu nutzen müssen folgende Packages in den src Ordner des 
 Dann den workspace bauen:
 > catkin build
 
+Folgende Befehle zum sourcen des workspaces ausführen:
+> echo "source PATH_TO_WORKSPACE/devel/setup.bash" >> ~/.bashrc
+> source ~/.bashrc
 
