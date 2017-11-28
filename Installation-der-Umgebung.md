@@ -38,6 +38,13 @@ Catkin Tools installieren
 > sudo apt-get install python-catkin-tools
 
 ***
+MoveIt installieren:
+
+> sudo apt-get install ros-indigo-moveit
+
+> source /opt/ros/indigo/setup.bash
+
+***
 
 Workspace einrichten
 
